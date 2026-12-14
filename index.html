@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barber Blessed - cortes clássicos e modernos em um ambiente exclusivo.">
+  <title>Barber Blessed | Barbearia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="logo" href="#inicio" aria-label="Barber Blessed, início">
+        <span class="logo-mark">B</span>
+        <span>Barber Blessed</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a class="nav-cta" href="#agendamento">Agendar horário</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Barbearia premium</p>
+        <h1>Estilo que <span>marca</span></h1>
+        <p class="hero-description">Mais que um corte. Uma experiência feita para quem entende que presença começa pelos detalhes.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#agendamento">Reservar agora</a>
+          <a class="text-link" href="#servicos">Conhecer serviços</a>
+        </div>
+      </div>
+      <div class="hero-image" aria-label="Barbeiro profissional realizando um corte">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=85" alt="Barbeiro realizando corte profissional">
+        <div class="image-badge">Desde<br><strong>2014</strong></div>
+      </div>
+    </section>
+
+    <section class="services" id="servicos">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">O que fazemos</p>
+            <h2>Nossos serviços</h2>
+          </div>
+          <p>Cortes precisos, barba alinhada e atendimento personalizado para um visual que seja só seu.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Corte clássico</h3>
+            <p>Corte tradicional com acabamento detalhado e acabamento na navalha.</p>
+            <div class="service-price">R$ 60</div>
+          </article>
+          <article class="service-card featured">
+            <span class="service-number">02</span>
+            <h3>Corte + barba</h3>
+            <p>Experiência completa com corte, desenho de barba e toalha quente.</p>
+            <div class="service-price">R$ 95</div>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Barba premium</h3>
+            <p>Modelagem precisa, hidratação e produtos exclusivos para cuidar da barba.</p>
+            <div class="service-price">R$ 45</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1622296089863-eb7fc530daa8?auto=format&fit=crop&w=1200&q=85" alt="Interior da barbearia Barber Blessed">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow light">Sobre nós</p>
+        <h2>Sonho jovem. Trabalho de verdade.</h2>
+        <p>A Barber Blessed foi criada e empreendida por Anael, que tem 17 anos e transformou sua paixão pela barbearia em um negócio próprio. Este site foi desenvolvido por ele com a missão de oferecer estilo, atendimento e identidade a cada cliente.</p>
+        <p>O sonho de Anael é expandir a barbearia, conquistar novos espaços e crescer continuamente até fazer da Barber Blessed uma marca reconhecida mundialmente.</p>
+        <div class="stats">
+          <div class="stat"><strong>17</strong><span>Anos de Anael</span></div>
+          <div class="stat"><strong>Anael</strong><span>Criador do site</span></div>
+          <div class="stat"><strong>∞</strong><span>Sonho de crescer</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="agendamento">
+      <div class="container booking-box">
+        <div class="booking-copy">
+          <p class="eyebrow">Agendamento</p>
+          <h2>Seu próximo corte começa aqui.</h2>
+          <p>Escolha o serviço e o horário. Nossa equipe entrará em contato para confirmar seu atendimento.</p>
+          <div class="booking-detail"><span>Seg - Sáb</span><strong>09:00 — 20:00</strong></div>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <div class="field">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Nome completo" required>
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" placeholder="(00) 00000-0000" required>
+          </div>
+          <div class="field">
+            <label for="servico">Serviço</label>
+            <select id="servico" name="servico" required>
+              <option value="">Selecione</option>
+              <option>Corte clássico</option>
+              <option>Corte + barba</option>
+              <option>Barba premium</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="data">Data</label>
+            <input id="data" name="data" type="date" required>
+          </div>
+          <button class="primary-button" type="submit">Solicitar horário</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <div class="container footer-content">
+      <a class="logo" href="#inicio">
+        <span class="logo-mark">B</span>
+        <span>Barber Blessed</span>
+      </a>
+      <p>Francisco Macedo — Piauí</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    document.querySelectorAll(".nav-links a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const dateInput = document.querySelector("#data");
+    dateInput.min = new Date().toISOString().split("T")[0];
+
+    document.querySelector("#booking-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const button = event.currentTarget.querySelector("button");
+      button.textContent = "Solicitação enviada";
+      button.disabled = true;
+      setTimeout(() => {
+        button.textContent = "Solicitar horário";
+        button.disabled = false;
+        event.currentTarget.reset();
+      }, 3000);
+    });
+  </script>
+</body>
+</html>
