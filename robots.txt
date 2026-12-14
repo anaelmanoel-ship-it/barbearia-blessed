@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anaelmanoel-ship-it.github.io/barbearia-blessed/sitemap.xml
